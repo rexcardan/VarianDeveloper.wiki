@@ -10,7 +10,7 @@
 [Blog about ESAPI (by Carlos Anderson)](http://www.carlosjanderson.com)  
 
 **Articles**  
-[Scripting the Varian DICOM DB Daemon with ESAPI + DCMTK](/wikipage?title=Scripting%20the%20Varian%20DICOM%20DB%20Daemon%20with%20ESAPI%20%2b%20DCMTK&referringTitle=Documentation)  
+[Scripting the Varian DICOM DB Daemon with ESAPI + DCMTK](https://github.com/rexcardan/VarianDeveloper/wiki/Scripting-the-Varian-DB-Daemon-with-ESAPI)  
 [Radiobiological Effect report and Aria Document post](/wikipage?title=Radiobiological%20Effect%20report%20and%20Aria%20Document%20post&referringTitle=Documentation)  
 
 **Source Code**  
