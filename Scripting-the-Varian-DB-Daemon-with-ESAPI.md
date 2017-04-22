@@ -1,5 +1,3 @@
-# Scripting the Varian DB Daemon with ESAPI + DCMTK
-
 Author: [Wayne Keranen](mailto:eclipsedeveloper@varian.com)
 
 _Disclaimer:  I’m an employee of Varian Medical Systems. The views in this post are my own, and do not necessarily represent the views of Varian._
